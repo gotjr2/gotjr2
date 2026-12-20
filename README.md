@@ -4,6 +4,14 @@
 
 방송 편집자 김성진입니다. Premiere Pro에서 자막 작업을 자동화하는 도구를 만듭니다. 편집자가 고친 표기를 다음 회차에 활용하고, 다른 시퀀스가 공유하는 이미지를 보호하는 데 집중합니다.
 
+### Caption Pro · 30초 시연 / 30-second demo
+
+[![하단을 비워 두고 자막을 위로 옮기는 시연 · Watch the caption move above the protected area](https://gotjr2.github.io/sungjin-studio-showcase/caption-cover.png)](https://gotjr2.github.io/sungjin-studio-showcase/#demo)
+
+[▶ 한국어 시연](https://gotjr2.github.io/sungjin-studio-showcase/#demo) · [Watch with English captions](https://gotjr2.github.io/sungjin-studio-showcase/en.html#demo) · [MP4](https://gotjr2.github.io/sungjin-studio-showcase/caption-demo.mp4)
+
+[내 자막 무료로 만들기](https://gotjr2.github.io/sungjin-studio-showcase/trial.html#demo-trial) · [Try Caption Pro free](https://gotjr2.github.io/sungjin-studio-showcase/trial-en.html#demo-trial)
+
 [자막 타이밍 직접 비교하기](https://gotjr2.github.io/sungjin-studio-showcase/) · [개발 사례와 검증 결과](https://github.com/gotjr2/sungjin-studio-showcase)
 
 [무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Premiere 패널 받기](https://gotjr2.github.io/sungjin-studio-showcase/guide.html) · [공개 협업 문의](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
