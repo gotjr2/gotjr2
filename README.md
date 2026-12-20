@@ -6,6 +6,10 @@
 
 [자막 타이밍 직접 비교하기](https://gotjr2.github.io/sungjin-studio-showcase/) · [개발 사례와 검증 결과](https://github.com/gotjr2/sungjin-studio-showcase)
 
+[무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Premiere 패널 받기](https://gotjr2.github.io/sungjin-studio-showcase/guide.html) · [공개 협업 문의](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
+
+문의는 공개됩니다. 연락처와 미공개 작업 자료는 제외해 주세요.
+
 ### 6프레임의 차이
 
 자막을 조금 더 오래 보여 주면 다음 컷을 가릴 수도 있습니다. 시연 화면에서 60프레임을 기준으로 **기존**과 **조정 후**를 번갈아 눌러 보세요. 슬라이더를 움직이면 문장이 사라지는 시점을 비교할 수 있습니다.
@@ -14,6 +18,6 @@
 
 I build tools for Korean broadcast editors working in Premiere Pro. My work spans local OCR, caption timing, transparent graphics and checks that keep shared media intact.
 
-[Try the six-frame demo in English](https://gotjr2.github.io/sungjin-studio-showcase/?lang=en) · [Read the case study](https://github.com/gotjr2/sungjin-studio-showcase#english)
+[Try the six-frame demo in English](https://gotjr2.github.io/sungjin-studio-showcase/en.html) · [Read the case study](https://github.com/gotjr2/sungjin-studio-showcase#english)
 
 The demo uses a fictional scene. The case study reports engineering tests using 352 caption drafts and 24 format combinations.
