@@ -14,7 +14,7 @@
 
 [자막 타이밍 직접 비교하기](https://gotjr2.github.io/sungjin-studio-showcase/) · [개발 사례와 검증 결과](https://github.com/gotjr2/sungjin-studio-showcase)
 
-[무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Premiere 패널 받기](https://gotjr2.github.io/sungjin-studio-showcase/guide.html) · [공개 협업 문의](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
+[무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Caption Check v1.1.0 무료 다운로드](https://github.com/gotjr2/premiere-caption-check/releases/tag/v1.1.0) · [설치 안내](https://gotjr2.github.io/sungjin-studio-showcase/guide.html) · [공개 협업 문의](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
 
 문의는 공개됩니다. 연락처와 미공개 작업 자료는 제외해 주세요.
 
