@@ -1,31 +1,21 @@
-# 김성진 · Sungjin Kim
+# EditNerdMan
 
-**Broadcast Editor & AI Workflow Developer**
+방송 편집자 EditNerdMan입니다. 자막 작업을 하다 불편했던 것을 Premiere Pro 도구로 만듭니다. 설치 없이 써 볼 수 있는 SRT 검사기와 프리미어용 무료 패널이 있습니다. 자막 사고를 잡는 과정은 유튜브 [EditNerdMan](https://www.youtube.com/@EditNerdMan)에 올립니다.
 
-방송 편집자 김성진입니다. Premiere Pro에서 자막 작업을 자동화하는 도구를 만듭니다. 편집자가 고친 표기를 다음 회차에 활용하고, 다른 시퀀스가 공유하는 이미지를 보호하는 데 집중합니다.
+I'm EditNerdMan, a broadcast editor. When something about caption work gets in my way, I build a Premiere Pro tool for it. There's an SRT checker you can try without installing anything and a free panel for Premiere. On my YouTube channel, [EditNerdMan](https://www.youtube.com/@EditNerdMan), I show how I catch caption mistakes.
 
-### Caption Pro · 30초 시연 / 30-second demo
+## 도구 / Tools
 
-[![하단을 비워 두고 자막을 위로 옮기는 시연 · Watch the caption move above the protected area](https://gotjr2.github.io/sungjin-studio-showcase/caption-cover.png)](https://gotjr2.github.io/sungjin-studio-showcase/#demo)
+| 이름 / Name | 하는 일 / What it does | 링크 / Link |
+| --- | --- | --- |
+| SRT 검사기 / SRT checker | 겹치는 자막과 읽기 시간이 부족한 문장을 찾습니다. / Finds overlapping cues and lines that go by too fast. | [한국어](https://editnerdman.github.io/caption-tools/check.html) · [English](https://editnerdman.github.io/caption-tools/check-en.html) |
+| EditNerdMan Caption Check | 같은 검사를 Premiere Pro 패널에서 합니다. 27.0 이상 대상입니다. / Runs the same checks in a Premiere Pro panel. Targets 27.0+. | [내려받기 / Download](https://github.com/EditNerdMan/premiere-caption-check/releases/latest) · [설명 / About](https://github.com/EditNerdMan/premiere-caption-check) |
+| SRT 교정기 / SRT repair | 번호와 시간 표기를 정리하고 짧은 겹침을 줄입니다. / Cleans up numbering and timestamps and trims short overlaps. | [한국어](https://editnerdman.github.io/caption-tools/repair.html) · [English](https://editnerdman.github.io/caption-tools/repair-en.html) |
+| 노출 시간 계산기 / Duration calculator | 다음 컷까지 부족한 프레임을 계산합니다. / Shows how many frames you're short before the next cut. | [한국어](https://editnerdman.github.io/caption-tools/duration.html) · [English](https://editnerdman.github.io/caption-tools/duration-en.html) |
+| Caption Pro 체험판 / Caption Pro demo | 자막을 배치하고 투명 PNG로 저장합니다. / Places a caption and saves it as a transparent PNG. | [한국어](https://editnerdman.github.io/caption-tools/trial.html) · [English](https://editnerdman.github.io/caption-tools/trial-en.html) |
 
-[▶ 한국어 시연](https://gotjr2.github.io/sungjin-studio-showcase/#demo) · [Watch with English captions](https://gotjr2.github.io/sungjin-studio-showcase/en.html#demo) · [MP4](https://gotjr2.github.io/sungjin-studio-showcase/caption-demo.mp4)
+## 문의 / Contact
 
-[내 자막 무료로 만들기](https://gotjr2.github.io/sungjin-studio-showcase/trial.html#demo-trial) · [Try Caption Pro free](https://gotjr2.github.io/sungjin-studio-showcase/trial-en.html#demo-trial)
+[공개 문의 남기기 / Open a public inquiry](https://github.com/EditNerdMan/caption-tools/issues/new?template=collaboration.md)
 
-[자막 타이밍 직접 비교하기](https://gotjr2.github.io/sungjin-studio-showcase/) · [개발 사례와 검증 결과](https://github.com/gotjr2/sungjin-studio-showcase)
-
-[무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Caption Check v1.1.0 무료 다운로드](https://github.com/gotjr2/premiere-caption-check/releases/tag/v1.1.0) · [설치 안내](https://gotjr2.github.io/sungjin-studio-showcase/guide.html) · [공개 협업 문의](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
-
-문의는 공개됩니다. 연락처와 미공개 작업 자료는 제외해 주세요.
-
-### 6프레임의 차이
-
-자막을 조금 더 오래 보여 주면 다음 컷을 가릴 수도 있습니다. 시연 화면에서 60프레임을 기준으로 **기존**과 **조정 후**를 번갈아 눌러 보세요. 슬라이더를 움직이면 문장이 사라지는 시점을 비교할 수 있습니다.
-
-### In English
-
-I build tools for Korean broadcast editors working in Premiere Pro. My work spans local OCR, caption timing, transparent graphics and checks that keep shared media intact.
-
-[Try the six-frame demo in English](https://gotjr2.github.io/sungjin-studio-showcase/en.html) · [Read the case study](https://github.com/gotjr2/sungjin-studio-showcase#english)
-
-The demo uses a fictional scene. The case study reports engineering tests using 352 caption drafts and 24 format combinations.
+문의는 공개됩니다. 연락처와 미공개 작업 자료는 제외해 주세요. / Inquiries are public. Please leave out contact details and unreleased material.
